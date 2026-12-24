@@ -4,6 +4,20 @@ All notable changes to cryptomotor. The file format stays v3: files from 3.1.0
 decrypt with this version, and 3.1.0 decrypts files from this version (give it
 `--low-memory` when the file used the 64 MiB setting).
 
+## [3.2.1] - 2026-12-24
+
+A rebuild with a fixed Go version. The program code and the file format are the
+same as in 3.2.0.
+
+### Security
+
+- Built with Go 1.27.5. Go 1.27.4 has GO-2026-7038, excessive memory use in
+  `encoding/json`, which the log output of cryptomotor reaches.
+
+### Fixed
+
+- The test suite passes on Windows: a test used `>` in a folder name.
+
 ## [3.2.0] - 2026-11-19
 
 Fixes from the audit of 2026-11-19 (finding IDs CM-xx in parentheses).

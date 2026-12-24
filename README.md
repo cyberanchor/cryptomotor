@@ -13,7 +13,7 @@
 
 <br>
 
-![Version](https://img.shields.io/badge/version-3.2.0-blue?style=flat-square)
+![Version](https://img.shields.io/badge/version-3.2.1-blue?style=flat-square)
 ![Go](https://img.shields.io/badge/Go-1.27.5+-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-linux%20%7C%20windows-lightgrey?style=flat-square)
@@ -133,8 +133,8 @@ Download the archive for your platform and `sha256sums.txt` from the
 
 ```bash
 sha256sum --ignore-missing -c sha256sums.txt
-gh attestation verify cryptomotor_v3.2.0_linux_amd64.zip --repo cyberanchor/cryptomotor
-unzip cryptomotor_v3.2.0_linux_amd64.zip cryptomotor
+gh attestation verify cryptomotor_v3.2.1_linux_amd64.zip --repo cyberanchor/cryptomotor
+unzip cryptomotor_v3.2.1_linux_amd64.zip cryptomotor
 ./cryptomotor --help
 ```
 
@@ -249,10 +249,10 @@ Colours are used only when stderr is a terminal and `NO_COLOR` is not set.
 
 ## Compatibility
 
-| | Decrypted by 3.1.0 | Decrypted by 3.2.0 |
+| | Decrypted by 3.1.0 | Decrypted by 3.2.x |
 |---|---|---|
 | File from 3.1.0 | yes, with the same `--low-memory` setting | yes, no flag needed |
-| File from 3.2.0 | yes; add `--low-memory` if it used 64 MiB (`--analyze` shows it) | yes, no flag needed |
+| File from 3.2.x | yes; add `--low-memory` if it used 64 MiB (`--analyze` shows it) | yes, no flag needed |
 
 ## Development
 
