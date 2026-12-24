@@ -14,7 +14,7 @@
 <br>
 
 ![Version](https://img.shields.io/badge/version-3.2.0-blue?style=flat-square)
-![Go](https://img.shields.io/badge/Go-1.27.4+-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Go](https://img.shields.io/badge/Go-1.27.5+-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-linux%20%7C%20windows-lightgrey?style=flat-square)
 ![Arch](https://img.shields.io/badge/arch-amd64%20%7C%20arm64-orange?style=flat-square)
@@ -143,7 +143,7 @@ README.md, LICENSE and CHANGELOG.md.
 
 ### From source
 
-Requires Go 1.27.4 or newer; packaging also needs `zip`.
+Requires Go 1.27.5 or newer; packaging also needs `zip`.
 
 ```bash
 git clone https://github.com/cyberanchor/cryptomotor
