@@ -332,7 +332,7 @@ func TestTamperedFilesRejected(t *testing.T) {
 		// XChaCha uses all 24 nonce bytes, so as an AES header the padding is not zero.
 		{"cipher swap", func(p string) { patch(t, p, int64(o.CipherID), byte(config.CipherAES256GCM)) }, ErrBadHeader},
 		{"kdf unknown", func(p string) { patch(t, p, int64(o.KDFMode), 0x07) }, ErrBadHeader},
-		{"kdf 64 MiB -> 4 GiB", func(p string) { patch(t, p, int64(o.KDFMode), byte(config.KDFStandard)) }, ErrNotEnoughMemory},
+		{"kdf 64 MiB to 4 GiB", func(p string) { patch(t, p, int64(o.KDFMode), byte(config.KDFStandard)) }, ErrNotEnoughMemory},
 		{"padded name len", func(p string) { patch(t, p, int64(o.FilenameLen+3), 0) }, ErrBadHeader},
 		{"name len shorter", func(p string) { patch(t, p, int64(o.OrigNameLen+3), 3) }, ErrBadHeader},
 		{"name len longer", func(p string) { patch(t, p, int64(o.OrigNameLen+3), 14) }, ErrBadHeader},
